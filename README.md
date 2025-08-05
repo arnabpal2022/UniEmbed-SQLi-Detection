@@ -71,13 +71,13 @@ pip install pandas numpy scikit-learn gensim matplotlib seaborn tensorflow tenso
 ## How To Use
 
 1. **Download the dataset:**  
-   Download the "SQL Injection" dataset from [Kaggle](https://www.kaggle.com/datasets/sajid576/sql-injection) and place it in your project directory.
+   Download the "SQL Injection" dataset from [Kaggle](https://www.kaggle.com/datasets/sajid576/sql-injection-dataset) and place it in your project directory.
 
 2. **Open and run the notebook:**  
-   Open `UniEmbed_SQLi.ipynb` in Jupyter Notebook or JupyterLab, and run each cell in order.
+   Open `UniEmbed_SQLi_Detection.ipynb` in Jupyter Notebook or JupyterLab, and run each cell in order.
 
 3. **Configure paths:**  
-   If your dataset is not named `sqli_dataset.csv` or is located elsewhere, change the path at the data loading step.
+   If your dataset is not named `SQLi_Dataset.csv` or is located elsewhere, change the path at the data loading step.
 
 4. **Explore the results:**  
    The notebook will output accuracy, F1, confusion matrices, ROC curves, and compare all feature extraction methods and classifiers.
@@ -94,7 +94,7 @@ Bakır, R. (2025). [UniEmbed: A Novel Approach to Detect XSS and SQL Injection A
 
 ## Acknowledgments
 
-- [SAJID576](https://www.kaggle.com/datasets/sajid576/sql-injection) for the open SQL injection dataset.
+- [SAJID576](https://www.kaggle.com/datasets/sajid576/sql-injection-dataset) for the open SQL injection dataset.
 - Tensorflow and Gensim teams for state-of-the-art NLP tools.
 - The original author for describing the hybrid feature fusion approach in detail.
 
